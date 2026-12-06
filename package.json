@@ -1,0 +1,25 @@
+{
+  "name": "tests",
+  "version": "1.0.0",
+  "main": "signout.spec.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rawanalqassab/tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rawanalqassab/tests/issues"
+  },
+  "homepage": "https://github.com/rawanalqassab/tests#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "1.47",
+    "dotenv": "^18.0.10"
+  },
+  "type": "module"
+}

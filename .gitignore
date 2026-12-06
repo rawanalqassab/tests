@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+test-results/
+
+# Environment file with secrets
+.env
+
+# Test credentials (real email/password)
+testData/users.js
+
+# macOS
+.DS_Store
